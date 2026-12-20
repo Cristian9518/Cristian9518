@@ -60,13 +60,19 @@ Aplicación propia con formularios de compra, ofertas por cantidad, contraentreg
 
 [Ver el caso de estudio](https://soycristianloaiza.com/proyectos/quick-order/) · [Ver documentación](https://github.com/Cristian9518/quick-order-showcase)
 
-### Panel de operaciones de Saviafem
+### Administrador de dropshipping · Saviafem
 
-Panel para centralizar pedidos, seguimiento logístico e integraciones con Shopify, WooCommerce, Dropi y WhatsApp. Incluye automatizaciones para apoyar la operación diaria de la tienda.
+<p>
+  <a href="https://soycristianloaiza.com/proyectos/administrador-dropshipping/">
+    <img src="https://raw.githubusercontent.com/Cristian9518/saviafem-admin-showcase/main/Captura%20de%20pantalla%202026-10-20%20091807.png" alt="Panel del administrador de dropshipping Saviafem" width="100%">
+  </a>
+</p>
 
-**Laravel · MySQL · Shopify · Dropi · WhatsApp · n8n**
+Plataforma en producción creada para gestionar la operación de Saviafem desde un solo lugar: pedidos, entregas y novedades logísticas, costos, rentabilidad, atención por WhatsApp, campañas y automatizaciones. Integra **Shopify, WooCommerce y Dropi**, sincroniza eventos de entrega y ofrece un servidor MCP para consultar herramientas operativas con asistentes de IA.
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/administrador-dropshipping/) · [Ver el showcase](https://github.com/Cristian9518/saviafem-admin-showcase)
+**Laravel · PHP · MySQL · Shopify · WooCommerce · Dropi · WhatsApp · MCP · n8n**
+
+[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/administrador-dropshipping/) · [Ver el showcase técnico](https://github.com/Cristian9518/saviafem-admin-showcase)
 
 ## Otros proyectos y herramientas
 
