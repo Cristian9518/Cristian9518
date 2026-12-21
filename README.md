@@ -1,7 +1,7 @@
 <h1 align="center">Cristian Loaiza</h1>
 
 <p align="center">
-  <strong>Desarrollo software a medida · E-commerce · Automatización</strong><br>
+  <strong>Desarrollo software a medida · E-commerce · Automatización · Integraciones con IA</strong><br>
   Pereira, Colombia
 </p>
 
@@ -15,68 +15,87 @@
 
 ## Proyectos principales
 
-### PublicaFlow
+### 1. PublicaFlow
 
-<p>
+<p align="center">
   <a href="https://github.com/Cristian9518/publicaflow">
     <img src="https://raw.githubusercontent.com/Cristian9518/publicaflow/main/assets/publicaflow-hero.svg" alt="PublicaFlow: sistema de publicación de contenido en redes sociales" width="100%">
   </a>
 </p>
 
-Aplicación de código abierto para organizar contenido y publicarlo en Facebook, Instagram, Threads, YouTube y TikTok. Incluye calendario editorial, integraciones, cola de publicaciones y un servidor MCP para trabajar desde asistentes de IA. Cada persona instala su propia copia y conecta sus cuentas.
+Aplicación de código abierto para planificar, preparar y publicar contenido en Facebook, Instagram, Threads, YouTube y TikTok. Incluye calendario editorial, compositor de videos, carruseles y enlaces, integración con Google Drive, cola de publicaciones con reintentos por canal y un servidor MCP de 22 herramientas para trabajar desde asistentes de IA. Cada persona instala su propia copia y conecta sus cuentas.
 
 **Laravel · PHP · MySQL · MCP · Google Drive · Meta · YouTube · TikTok**
 
 [Ver PublicaFlow en GitHub](https://github.com/Cristian9518/publicaflow) · [Abrir el portafolio](https://soycristianloaiza.com/proyectos/)
 
-### IntegralVet · Sistema de gestión veterinaria
+---
 
-<p>
-  <a href="https://soycristianloaiza.com/proyectos/sistema-gestion-veterinaria/">
-    <img src="https://raw.githubusercontent.com/Cristian9518/veterinary-pos-showcase/main/screenshots/desktop/03-pos.webp" alt="Punto de venta del sistema de gestión desarrollado para IntegralVet" width="49%">
-  </a>
-  <a href="https://soycristianloaiza.com/proyectos/sistema-gestion-veterinaria/">
-    <img src="https://raw.githubusercontent.com/Cristian9518/veterinary-pos-showcase/main/screenshots/desktop/05-pago-mixto.webp" alt="Pantalla de pago mixto del sistema veterinario" width="49%">
-  </a>
-</p>
+### 2. Administrador de dropshipping Saviafem
 
-Sistema a medida para apoyar la operación de IntegralVet: punto de venta, pagos mixtos, caja, inventario, cartera, clientes, reportes y auditoría. También cuenta con una PWA y herramientas MCP para consultar información operativa y asistir el flujo de ventas.
-
-**Laravel · Vue · Inertia · TypeScript · MySQL · MCP**
-
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/sistema-gestion-veterinaria/) · [Ver documentación y más capturas](https://github.com/Cristian9518/veterinary-pos-showcase)
-
-### Quick Order para Shopify
-
-<p>
-  <a href="https://soycristianloaiza.com/proyectos/quick-order/">
-    <img src="https://raw.githubusercontent.com/Cristian9518/quick-order-showcase/main/07-constructor.jpg" alt="Constructor visual de formularios de compra Quick Order para Shopify" width="100%">
+<p align="center">
+  <a href="https://github.com/Cristian9518/administrador-dropshipping-saviafem">
+    <img src="https://raw.githubusercontent.com/Cristian9518/administrador-dropshipping-saviafem/main/screenshots/01-panel.webp" alt="Panel operativo del administrador de dropshipping Saviafem" width="100%">
   </a>
 </p>
 
-Aplicación propia con formularios de compra, ofertas por cantidad, contraentrega, seguimiento de conversiones y webhooks para conectar servicios externos.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cristian9518/administrador-dropshipping-saviafem/main/screenshots/02-pedidos.webp" alt="Pedidos, utilidad y estado logístico en Saviafem" width="49%">
+  <img src="https://raw.githubusercontent.com/Cristian9518/administrador-dropshipping-saviafem/main/screenshots/04-automatizacion-flujo.webp" alt="Constructor visual de automatizaciones de Saviafem" width="49%">
+</p>
 
-**Shopify · React Router · TypeScript · Prisma · PostgreSQL**
+Plataforma privada en operación para centralizar la operación de comercio electrónico y dropshipping: pedidos y entregas, novedades logísticas de **Dropi**, costos y rentabilidad, clientes, marketing con **Meta Ads** y **UTM**, **WhatsApp** con plantillas y automatizaciones, y recuperación de carritos. Integra **Shopify, WooCommerce y Dropi**, sincroniza guías y entregas, y expone un servidor **MCP** con herramientas de consulta, configuración y ejecución controlada para asistentes de IA.
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/quick-order/) · [Ver documentación](https://github.com/Cristian9518/quick-order-showcase)
+*Las capturas corresponden a un entorno de demostración con datos sintéticos.*
 
-### Administrador de dropshipping · Saviafem
+**Laravel · PHP · React · PostgreSQL · Shopify · WooCommerce · Dropi · WhatsApp · Meta Ads · n8n · MCP**
 
-<p>
-  <a href="https://soycristianloaiza.com/proyectos/administrador-dropshipping/">
-    <img src="https://raw.githubusercontent.com/Cristian9518/saviafem-admin-showcase/main/Captura%20de%20pantalla%202026-10-20%20091807.png" alt="Panel del administrador de dropshipping Saviafem" width="100%">
+[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/administrador-dropshipping/) · [Ver el showcase técnico](https://github.com/Cristian9518/administrador-dropshipping-saviafem)
+
+---
+
+### 3. IntegralVet · Sistema de gestión veterinaria
+
+<p align="center">
+  <a href="https://github.com/Cristian9518/sistema-veterinario-integralvet">
+    <img src="https://raw.githubusercontent.com/Cristian9518/sistema-veterinario-integralvet/main/screenshots/desktop/01-dashboard.webp" alt="Panel de inicio de IntegralVet con acceso a POS, pacientes, cuentas abiertas y caja" width="100%">
   </a>
 </p>
 
-Plataforma en producción creada para gestionar la operación de Saviafem desde un solo lugar: pedidos, entregas y novedades logísticas, costos, rentabilidad, atención por WhatsApp, campañas y automatizaciones. Integra **Shopify, WooCommerce y Dropi**, sincroniza eventos de entrega y ofrece un servidor MCP para consultar herramientas operativas con asistentes de IA.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cristian9518/sistema-veterinario-integralvet/main/screenshots/desktop/02-pos.webp" alt="Punto de venta de IntegralVet con carrito y pagos mixtos" width="49%">
+  <img src="https://raw.githubusercontent.com/Cristian9518/sistema-veterinario-integralvet/main/screenshots/desktop/03-pago-mixto.webp" alt="Cobro mixto con efectivo y tarjeta en IntegralVet" width="49%">
+</p>
 
-**Laravel · PHP · MySQL · Shopify · WooCommerce · Dropi · WhatsApp · MCP · n8n**
+Sistema a medida para la operación diaria de una clínica veterinaria: punto de venta con pagos mixtos y crédito, caja con arqueo, inventario y edición masiva, cartera con abonos, clientes y pacientes, cuentas abiertas de hospitalización y cirugía, reportes de rentabilidad, web pública y PWA instalable. Integra **Recorvet** en modo solo lectura y un servidor **MCP con OAuth 2.0 y 29 herramientas** para consultar la operación y asistir ventas y abonos con permisos, confirmación y auditoría.
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/administrador-dropshipping/) · [Ver el showcase técnico](https://github.com/Cristian9518/saviafem-admin-showcase)
+*La clínica autorizó el nombre IntegralVet; las capturas usan datos de demostración anonimizados.*
+
+**Laravel · PHP · Vue · Inertia · TypeScript · MySQL · PWA · Recorvet · MCP · OAuth 2.0**
+
+[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/sistema-gestion-veterinaria/) · [Ver documentación y más capturas](https://github.com/Cristian9518/sistema-veterinario-integralvet)
+
+---
+
+### 4. Quick Order para Shopify
+
+<p align="center">
+  <a href="https://github.com/Cristian9518/compra-rapida-shopify">
+    <img src="https://raw.githubusercontent.com/Cristian9518/compra-rapida-shopify/main/07-constructor.jpg" alt="Constructor visual de formularios de compra Quick Order para Shopify" width="82%">
+  </a>
+</p>
+
+Aplicación para **Shopify** con formularios de compra configurables, ofertas por cantidad, checkout contraentrega (COD), cobertura geográfica, seguimiento de conversiones, carritos abandonados y webhooks para conectar automatizaciones y mensajería.
+
+**Shopify · React Router · TypeScript · Prisma · PostgreSQL · Webhooks · n8n**
+
+[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/quick-order/) · [Ver documentación](https://github.com/Cristian9518/compra-rapida-shopify)
+
+---
 
 ## Otros proyectos y herramientas
 
-- [Calculadora gratuita de rentabilidad para dropshipping](https://cristian9518.github.io/calculadora-dropshipping/) · Herramienta web para estimar costos, precio de venta y margen.
+- [Calculadora gratuita de rentabilidad para dropshipping](https://cristian9518.github.io/calculadora-dropshipping/) · Herramienta web para estimar costos, precio de venta, margen y ofertas por cantidad sin enviar datos a un servidor. [Código en GitHub](https://github.com/Cristian9518/calculadora-dropshipping).
 - [Mahe Store](https://soycristianloaiza.com/proyectos/mahe-store/) · Catálogo digital con administración de productos y medición de interacciones hacia WhatsApp.
 - **Bioscan** · Plataforma en desarrollo para imágenes médicas veterinarias con Laravel, Orthanc, DICOM y PostgreSQL.
 - [Más proyectos web y e-commerce](https://soycristianloaiza.com/proyectos/) · Experiencia con WordPress, WooCommerce y Shopify, incluyendo trabajos en colaboración con Getyweb.
@@ -85,12 +104,12 @@ Plataforma en producción creada para gestionar la operación de Saviafem desde 
 
 Desarrollador de software con más de siete años de experiencia en aplicaciones web, comercio electrónico y soluciones a medida. Trabajo con Laravel, PHP, JavaScript y TypeScript para conectar sistemas, automatizar procesos y resolver necesidades concretas de negocio.
 
-También desarrollo en WordPress, WooCommerce y Shopify: plugins, temas, integraciones y mejoras de rendimiento. En proyectos de IA e integraciones implemento herramientas MCP con autenticación, permisos y validación de operaciones.
+También desarrollo en WordPress, WooCommerce y Shopify: plugins, temas, integraciones y mejoras de rendimiento. En proyectos de IA e integraciones implemento servidores MCP con autenticación, permisos, confirmaciones y auditoría.
 
 ## Tecnologías
 
 **Backend:** PHP, Laravel, Node.js, TypeScript, Python  
-**Frontend:** JavaScript, Vue.js, Inertia.js, React Router, Astro, HTML, CSS, Tailwind CSS  
+**Frontend:** JavaScript, Vue.js, Inertia.js, React, React Router, Astro, HTML, CSS, Tailwind CSS  
 **Datos:** MySQL, PostgreSQL, SQLite, Prisma  
 **Integraciones:** MCP, REST, GraphQL, OAuth 2.0, webhooks, n8n  
 **E-commerce y CMS:** Shopify, WordPress, WooCommerce, ACF, JetEngine, Elementor, Gutenberg  
