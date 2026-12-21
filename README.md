@@ -81,13 +81,13 @@ Sistema a medida para la operación diaria de una clínica veterinaria: punto de
 
 <p align="center">
   <a href="https://github.com/Cristian9518/compra-rapida-shopify">
-    <img src="https://raw.githubusercontent.com/Cristian9518/compra-rapida-shopify/main/07-constructor.jpg" alt="Constructor visual de formularios de compra Quick Order para Shopify" width="82%">
+    <img src="https://raw.githubusercontent.com/Cristian9518/compra-rapida-shopify/main/screenshots/05-constructor-formulario.webp" alt="Constructor visual actual de Quick Order para Shopify con bloques, vista previa y propiedades" width="86%">
   </a>
 </p>
 
-Aplicación para **Shopify** con formularios de compra configurables, ofertas por cantidad, checkout contraentrega (COD), cobertura geográfica, seguimiento de conversiones, carritos abandonados y webhooks para conectar automatizaciones y mensajería.
+Aplicación para **Shopify** con constructor visual de ofertas y formularios, checkout contraentrega u online, order bump, intento de salida, upsell COD, carritos abandonados, exportación a Google Sheets, analítica con Meta Pixel, GA4 y TikTok, y webhooks firmados para conectar automatizaciones y mensajería.
 
-**Shopify · React Router · TypeScript · Prisma · PostgreSQL · Webhooks · n8n**
+**Shopify · React Router 7 · TypeScript · Prisma · PostgreSQL · Google Sheets · Webhooks · n8n**
 
 [Ver el caso de estudio](https://soycristianloaiza.com/proyectos/quick-order/) · [Ver documentación](https://github.com/Cristian9518/compra-rapida-shopify)
 
