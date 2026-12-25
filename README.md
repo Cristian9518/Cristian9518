@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://soycristianloaiza.com/">Portafolio</a> ·
+  <a href="https://soycristianloaiza.com/s/x1g">Portafolio</a> ·
   <a href="https://linkedin.com/in/cristian-loaiza-florez-64ba83246/">LinkedIn</a> ·
   <a href="mailto:calf9518@gmail.com">Contacto</a>
 </p>
@@ -27,7 +27,7 @@ Aplicación de código abierto para planificar, preparar y publicar contenido en
 
 **Laravel · PHP · MySQL · MCP · Google Drive · Meta · YouTube · TikTok**
 
-[Ver PublicaFlow en GitHub](https://github.com/Cristian9518/publicaflow) · [Abrir el portafolio](https://soycristianloaiza.com/proyectos/)
+[Ver PublicaFlow en GitHub](https://github.com/Cristian9518/publicaflow) · [Abrir el portafolio](https://soycristianloaiza.com/s/x2g)
 
 ---
 
@@ -50,7 +50,7 @@ Plataforma privada en operación para centralizar la operación de comercio elec
 
 **Laravel · PHP · React · PostgreSQL · Shopify · WooCommerce · Dropi · WhatsApp · Meta Ads · n8n · MCP**
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/administrador-dropshipping/) · [Ver el showcase técnico](https://github.com/Cristian9518/administrador-dropshipping-saviafem)
+[Ver el caso de estudio](https://soycristianloaiza.com/s/x3g) · [Ver el showcase técnico](https://github.com/Cristian9518/administrador-dropshipping-saviafem)
 
 ---
 
@@ -73,7 +73,7 @@ Sistema a medida para la operación diaria de una clínica veterinaria: punto de
 
 **Laravel · PHP · Vue · Inertia · TypeScript · MySQL · PWA · Recorvet · MCP · OAuth 2.0**
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/sistema-gestion-veterinaria/) · [Ver documentación y más capturas](https://github.com/Cristian9518/sistema-veterinario-integralvet)
+[Ver el caso de estudio](https://soycristianloaiza.com/s/x4g) · [Ver documentación y más capturas](https://github.com/Cristian9518/sistema-veterinario-integralvet)
 
 ---
 
@@ -89,16 +89,16 @@ Aplicación para **Shopify** con constructor visual de ofertas y formularios, ch
 
 **Shopify · React Router 7 · TypeScript · Prisma · PostgreSQL · Google Sheets · Webhooks · n8n**
 
-[Ver el caso de estudio](https://soycristianloaiza.com/proyectos/quick-order/) · [Ver documentación](https://github.com/Cristian9518/compra-rapida-shopify)
+[Ver el caso de estudio](https://soycristianloaiza.com/s/x5g) · [Ver documentación](https://github.com/Cristian9518/compra-rapida-shopify)
 
 ---
 
 ## Otros proyectos y herramientas
 
 - [Calculadora gratuita de rentabilidad para dropshipping](https://cristian9518.github.io/calculadora-dropshipping/) · Herramienta web para estimar costos, precio de venta, margen y ofertas por cantidad sin enviar datos a un servidor. [Código en GitHub](https://github.com/Cristian9518/calculadora-dropshipping).
-- [Mahe Store](https://soycristianloaiza.com/proyectos/mahe-store/) · Catálogo digital con administración de productos y medición de interacciones hacia WhatsApp.
+- [Mahe Store](https://soycristianloaiza.com/s/x6g) · Catálogo digital con administración de productos y medición de interacciones hacia WhatsApp.
 - **Bioscan** · Plataforma en desarrollo para imágenes médicas veterinarias con Laravel, Orthanc, DICOM y PostgreSQL.
-- [Más proyectos web y e-commerce](https://soycristianloaiza.com/proyectos/) · Experiencia con WordPress, WooCommerce y Shopify, incluyendo trabajos en colaboración con Getyweb.
+- [Más proyectos web y e-commerce](https://soycristianloaiza.com/s/x2g) · Experiencia con WordPress, WooCommerce y Shopify, incluyendo trabajos en colaboración con Getyweb.
 
 ## Sobre mí
 
@@ -117,8 +117,8 @@ También desarrollo en WordPress, WooCommerce y Shopify: plugins, temas, integra
 
 ## Contacto
 
-Comparto proyectos, herramientas y aprendizajes sobre desarrollo de software, automatización e inteligencia artificial en [soycristianloaiza.com](https://soycristianloaiza.com/).
+Comparto proyectos, herramientas y aprendizajes sobre desarrollo de software, automatización e inteligencia artificial en [soycristianloaiza.com](https://soycristianloaiza.com/s/x1g).
 
 Estoy abierto a oportunidades en desarrollo Full Stack, backend, frontend, WordPress, Shopify e integraciones, en Pereira o de forma remota desde Colombia.
 
-**[Portafolio](https://soycristianloaiza.com/) · [LinkedIn](https://linkedin.com/in/cristian-loaiza-florez-64ba83246/) · [Correo](mailto:calf9518@gmail.com)**
+**[Portafolio](https://soycristianloaiza.com/s/x1g) · [LinkedIn](https://linkedin.com/in/cristian-loaiza-florez-64ba83246/) · [Correo](mailto:calf9518@gmail.com)**
